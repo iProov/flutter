@@ -19,6 +19,11 @@ We also provide an API Client written in Dart to call our [REST API v2](https://
 - Android Gradle Plugin 8.9.1 and above
 - JDK 17 and above
 
+This version wraps the following native SDKs:
+
+- iOS SDK [14.1.0](https://github.com/iProov/ios/releases/tag/14.1.0)
+- Android SDK [12.1.1](https://github.com/iProov/android/releases/tag/v12.1.1)
+
 ## Repository contents
 
 The iProov Flutter SDK is provided via this repository, which contains the following:
@@ -40,7 +45,7 @@ Add the following to your project's `pubspec.yaml` file:
 
 ```yaml
 dependencies:
-  iproov_flutter: ^7.0.0
+  iproov_flutter: ^7.1.0
 ```
 
 You can then install it with:
@@ -341,6 +346,13 @@ const options = Options(
 ```
 
 > **Note**: `NaturalFilter` is available for Liveness Assurance claims only. Attempts to use `NaturalFilter` for Genuine Presence Assurance claims will result in an error.
+
+## Localization
+
+The plugin uses the native SDKs' strings, so you customize or translate them in each platform's app project, following that SDK's instructions:
+
+- **Android**: all strings are prefixed with `iproov__`, and you can override them in your app's `android/app/src/main/res/values/strings.xml` (and `values-<language>/strings.xml`). See the [Android documentation](https://github.com/iProov/android#string-localization--customization).
+- **iOS**: see the [Localization Guide](https://github.com/iProov/ios/wiki/Localization).
 
 ## Handling errors
 

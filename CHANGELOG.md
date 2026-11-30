@@ -1,5 +1,27 @@
 # iProov Face Flutter SDK
 
+## 7.1.0
+
+iProov Face Flutter SDK v7.1.0 includes the following changes
+
+### Flutter
+
+* Renamed `LICENSE.md` to `LICENSE`, the file name pub.dev expects.
+* Fixed the example app failing to launch on iOS 26 and above. Its `Info.plist` now declares a `UIApplicationSceneManifest` pointing at `FlutterSceneDelegate`. This raises the example app's minimum Flutter version to 3.35.0.
+* Added a Localization section to the README, linking to each native SDK's guide.
+
+### Android
+
+* Upgraded SDK to [v12.1.1](https://github.com/iProov/android/releases/tag/v12.1.1).
+* A `MOTION_ISSUE` failure now asks the user to align their face in the oval and keep still, instead of suggesting a different device. An app that overrides `iproov__failure_motion_issue` in its own `strings.xml` still shows its own text.
+* Fixed a crash at the start of the first session in apps built with Android Gradle Plugin 9.1 or later and R8.
+
+### iOS
+
+* Upgraded SDK to [v14.1.0](https://github.com/iProov/ios/releases/tag/14.1.0).
+* On iPhone Duo, the capture pauses while the phone is open and asks the user to close it. Its text uses the new localization key `IProov_PromptCloseDevice`.
+* The `motionIssue` failure now asks the user to align their face and keep still, instead of suggesting a different device.
+
 ## 7.0.0
 
 iProov Face Flutter SDK v7.0.0 includes the following changes

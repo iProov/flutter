@@ -5,6 +5,7 @@ publish_to: 'none'
 
 environment:
   sdk: '>=3.3.4 <4.0.0'
+  flutter: '>=3.35.0'
 
 dependencies:
   flutter:

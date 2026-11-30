@@ -7,7 +7,7 @@ Pod::Spec.new do |s|
   s.version          = pubspec["version"]
   s.summary          = pubspec["description"]
   s.homepage         = pubspec["homepage"]
-  s.license          = { :type => 'commercial', :file => '../LICENSE.md' }
+  s.license          = { :type => 'commercial', :file => '../LICENSE' }
   s.author           = { 'iProov' => 'support@iproov.com' }
   s.source           = { :path => '.' }
   
